@@ -1,0 +1,5 @@
+{
+  "name": "Hệ thống Kiểm tra Tin học 10 - Học kỳ II",
+  "description": "Ứng dụng kiểm tra trắc nghiệm trực tuyến môn Tin học lớp 10, hỗ trợ xáo trộn đề, nộp bài lên Google Sheets và xuất kết quả.",
+  "requestFramePermissions": []
+}
